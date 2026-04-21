@@ -1,0 +1,38 @@
+:root{
+    font-size: 1rem;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Nav-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    /* gap: 0.1rem; */
+    height: 8vh;
+    
+    background-color: navy;
+  
+}
+.Nav-container a{
+    margin-right: 2rem;
+    color: white;
+    margin-top: 0.5rem;
+    text-decoration: none;
+}
+@media (max-width:45rem){
+    .Nav-container{
+        flex-direction: row;
+        height: 11vh;
+          font-size: 0.58rem;
+          background-color: rgb(3, 48, 66);
+        justify-content: end;
+    }
+    .Nav-container a{
+          margin-top: 1rem;
+    color: white;
+
+}
+}
